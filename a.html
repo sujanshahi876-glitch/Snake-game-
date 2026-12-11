@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="ne">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Snake Game</title>
+<link rel="stylesheet" href="b.css">
+</head>
+<body>
+<h1>Snake</h1>
+<div class="bar">
+  <span>Score <b id="score">0</b></span>
+  <span>Best <b id="best">0</b></span>
+</div>
+
+<div class="wrap">
+  <canvas id="c" width="360" height="360"></canvas>
+  <div class="msg" id="msg">
+    <p id="msgText">Swipe, arrow keys ya buttons use garnus</p>
+    <button id="start">Start</button>
+  </div>
+</div>
+
+<div class="pad">
+  <button class="u" data-d="up">▲</button>
+  <button class="l" data-d="left">◀</button>
+  <button class="d" data-d="down">▼</button>
+  <button class="r" data-d="right">▶</button>
+</div>
+
+<script src="c.js"></script>
+</body>
+</html>
